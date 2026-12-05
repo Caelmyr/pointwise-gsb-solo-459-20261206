@@ -1,0 +1,133 @@
+{
+  "schema": "groove-gauge/pad-adoption/1",
+  "adopted": true,
+  "savedAt": "2026-12-05T21:44:52.502Z",
+  "outgoingPiece": {
+    "id": "outgoing-piece-01",
+    "mountedSpecimen": "Reed notch",
+    "mountedValues": [
+      1,
+      5,
+      5,
+      5,
+      2,
+      1,
+      0,
+      3
+    ],
+    "evidenceRun": "deliverables/handover/shoe-right/run.json",
+    "evidenceMethod": "old broad ticket + calibrated Right-shoe full sweep, exhaustive compatibility enumeration after reopening the saved record"
+  },
+  "pendingFeet": {
+    "4": {
+      "verifiedHeight": 2
+    },
+    "5": {
+      "verifiedHeight": 1
+    }
+  },
+  "pad": {
+    "sharedThicknessT": 2,
+    "thicknessGrid": "integer 0..4",
+    "receiver": {
+      "file": "data/gauge-intake/common-receiver.csv",
+      "sha256": "6f301637b9e6e4c0e796f94c8e50d9bf164ffe9555d8c0e7298d24895605933f",
+      "rails": [
+        {
+          "station": 4,
+          "lowRaw": "1",
+          "highRaw": "1",
+          "low": "1",
+          "high": "1"
+        },
+        {
+          "station": 5,
+          "lowRaw": "1",
+          "highRaw": "1",
+          "low": "1",
+          "high": "1"
+        }
+      ]
+    }
+  },
+  "gapChecks": [
+    {
+      "foot": 4,
+      "height": 2,
+      "t": 2,
+      "rLow": "1",
+      "rHigh": "1",
+      "gapMin": "1",
+      "gapMax": "1",
+      "gapMinExact": "1/1",
+      "gapMaxExact": "1/1",
+      "passes": true
+    },
+    {
+      "foot": 5,
+      "height": 1,
+      "t": 2,
+      "rLow": "1",
+      "rHigh": "1",
+      "gapMin": "2",
+      "gapMax": "2",
+      "gapMinExact": "2/1",
+      "gapMaxExact": "2/1",
+      "passes": true
+    }
+  ],
+  "guarantee": {
+    "status": "guarantee",
+    "statusZh": "同一块垫可担保两脚",
+    "rule": "For every r in both closed ruler intervals and the chosen integer t, both gaps stay within the inclusive 1..2 window."
+  },
+  "adoptionStatement": "Adopt ONE shared pad of thickness t=2. For foot 4 (h=2, r=1) gap=1; for foot 5 (h=1, r=1) gap=2; both inclusive endpoints of the allowed 1..2 window.",
+  "recheckSequence": [
+    {
+      "receiver": "common-receiver.csv",
+      "label": "同总实尺两份 · 其一（双脚 r=1 同尺）",
+      "status": "guarantee",
+      "statusZh": "同一块垫可担保两脚",
+      "guaranteedT": [
+        2
+      ],
+      "possibleT": [
+        2
+      ],
+      "chosenT": 2,
+      "artifact": "deliverables/pad/recheck-common.json"
+    },
+    {
+      "receiver": "separate-receiver.csv",
+      "label": "同总实尺两份 · 其二（r4=0 / r5=2，总尺相同）",
+      "status": "conflict",
+      "statusZh": "两脚各自可装但无同一块垫·冲突",
+      "guaranteedT": [],
+      "possibleT": [],
+      "chosenT": null,
+      "artifact": "deliverables/pad/recheck-separate.json"
+    },
+    {
+      "receiver": "spanning-receiver.csv",
+      "label": "跨界一份（r∈[9/10,11/10] 跨过整数 1）",
+      "status": "install-only-pending",
+      "statusZh": "误差下可装但不足以担保·待补",
+      "guaranteedT": [],
+      "possibleT": [
+        2
+      ],
+      "chosenT": null,
+      "artifact": "deliverables/pad/recheck-spanning.json"
+    },
+    {
+      "receiver": "missing-receiver.csv",
+      "label": "缺脚一份（只有 station 4 行）",
+      "status": "missing-foot-pending",
+      "statusZh": "缺脚待补",
+      "guaranteedT": [],
+      "possibleT": [],
+      "chosenT": null,
+      "artifact": "deliverables/pad/recheck-missing.json"
+    }
+  ]
+}

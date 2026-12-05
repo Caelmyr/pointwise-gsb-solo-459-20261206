@@ -1,0 +1,74 @@
+{
+  "schema": "groove-gauge/pad-recheck/1",
+  "receiverFile": "data/gauge-intake/missing-receiver.csv",
+  "receiverLabel": "缺脚一份（只有 station 4 行）",
+  "receiverSha256": "c4cd6e3ea9b496ffae7e8b62973cffd551e5800a10218d656bfc5fa78a90bcb7",
+  "parsedRails": [
+    {
+      "station": 4,
+      "lowRaw": "1",
+      "highRaw": "1",
+      "low": "1",
+      "high": "1"
+    }
+  ],
+  "missingFootStations": [
+    5
+  ],
+  "evidence": {
+    "sourceRun": "deliverables/handover/shoe-right/run.json (reopened via session.reopen)",
+    "derivedFeet": {
+      "4": 2,
+      "5": 1
+    },
+    "crossCheckRun": "deliverables/handover/point-two-feet/run.json",
+    "crossCheckFeet": {
+      "4": 2,
+      "5": 1
+    }
+  },
+  "padRule": "gap_foot = t + r_foot - h_foot; guarantee requires 1 <= gap <= 2 for every r in the closed interval; t integer 0..4; endpoints inclusive.",
+  "plan": {
+    "status": "missing-foot-pending",
+    "statusZh": "缺脚待补",
+    "reason": "One pending foot has no row on this receiver ruler; its r interval is unknown, so no shared pad can guarantee both feet.",
+    "perFoot": {
+      "4": {
+        "height": 2,
+        "rail": {
+          "low": "1",
+          "high": "1",
+          "lowQ": {
+            "n": 1,
+            "d": 1
+          },
+          "highQ": {
+            "n": 1,
+            "d": 1
+          }
+        },
+        "guaranteeTRaw": {
+          "tMin": 2,
+          "tMax": 3
+        },
+        "guaranteeT": [
+          2,
+          3
+        ],
+        "possibleT": [
+          2,
+          3
+        ]
+      },
+      "5": {
+        "missing": true,
+        "height": 1
+      }
+    },
+    "guaranteedT": [],
+    "possibleT": [],
+    "chosenT": null,
+    "gaps": []
+  },
+  "verdictText": "缺脚待补 (missing-foot-pending)\n  foot 4: h=2, r∈[1,1], guarantee t∈{2,3}, possible t∈{2,3}\n  foot 5: no receiver row -> r unknown\n  shared guaranteed t ∈ {∅}; shared possible t ∈ {∅}"
+}

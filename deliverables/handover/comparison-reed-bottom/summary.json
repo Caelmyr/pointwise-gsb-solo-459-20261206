@@ -1,0 +1,127 @@
+{
+  "key": "compareReedBroad",
+  "dir": "comparison-reed-bottom",
+  "tip": "broad",
+  "mountedValues": [
+    1,
+    5,
+    5,
+    5,
+    2,
+    1,
+    0,
+    3
+  ],
+  "actions": [
+    {
+      "type": "lower",
+      "index": 0
+    },
+    {
+      "type": "lower",
+      "index": 1
+    },
+    {
+      "type": "lower",
+      "index": 2
+    },
+    {
+      "type": "lower",
+      "index": 3
+    },
+    {
+      "type": "lower",
+      "index": 4
+    },
+    {
+      "type": "lower",
+      "index": 5
+    },
+    {
+      "type": "lower",
+      "index": 6
+    },
+    {
+      "type": "lower",
+      "index": 7
+    }
+  ],
+  "curve": [
+    4,
+    5,
+    5,
+    5,
+    4,
+    2,
+    2,
+    3
+  ],
+  "readings": [
+    {
+      "number": 1,
+      "index": 0,
+      "height": 4,
+      "contacts": [
+        1
+      ]
+    },
+    {
+      "number": 2,
+      "index": 1,
+      "height": 5,
+      "contacts": [
+        1
+      ]
+    },
+    {
+      "number": 3,
+      "index": 2,
+      "height": 5,
+      "contacts": [
+        2
+      ]
+    },
+    {
+      "number": 4,
+      "index": 3,
+      "height": 5,
+      "contacts": [
+        3
+      ]
+    },
+    {
+      "number": 5,
+      "index": 4,
+      "height": 4,
+      "contacts": [
+        3
+      ]
+    },
+    {
+      "number": 6,
+      "index": 5,
+      "height": 2,
+      "contacts": [
+        3
+      ]
+    },
+    {
+      "number": 7,
+      "index": 6,
+      "height": 2,
+      "contacts": [
+        7
+      ]
+    },
+    {
+      "number": 8,
+      "index": 7,
+      "height": 3,
+      "contacts": [
+        7
+      ]
+    }
+  ],
+  "tapePngSha256": "f66818a976700e5c55bd0510e19d3bc901e5689b3b433a18f032e2df32f5d8b9",
+  "tapePngBytes": 102
+}

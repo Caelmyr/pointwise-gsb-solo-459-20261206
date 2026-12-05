@@ -1,0 +1,192 @@
+{
+  "schema": "groove-gauge/pad-reverify/1",
+  "recomputedFrom": {
+    "oldTicket": "data/gauge-intake/old-heights.csv (re-read)",
+    "evidenceRun": "deliverables/handover/shoe-right/run.json (reopened + replayed)",
+    "crossCheckRun": "deliverables/handover/point-two-feet/run.json (reopened + replayed)",
+    "rulers": [
+      "data/gauge-intake/common-receiver.csv (re-parsed)",
+      "data/gauge-intake/separate-receiver.csv (re-parsed)",
+      "data/gauge-intake/spanning-receiver.csv (re-parsed)",
+      "data/gauge-intake/missing-receiver.csv (re-parsed)"
+    ]
+  },
+  "baseCompatibleShapes": 180,
+  "verifiedFeet": {
+    "4": 2,
+    "5": 1
+  },
+  "crossCheckFeet": {
+    "4": 2,
+    "5": 1
+  },
+  "rechecks": [
+    {
+      "receiverFile": "data/gauge-intake/common-receiver.csv",
+      "missingFootStations": [],
+      "parsedRails": [
+        {
+          "station": 4,
+          "low": "1",
+          "high": "1"
+        },
+        {
+          "station": 5,
+          "low": "1",
+          "high": "1"
+        }
+      ],
+      "status": "guarantee",
+      "statusZh": "同一块垫可担保两脚",
+      "guaranteedT": [
+        2
+      ],
+      "possibleT": [
+        2
+      ],
+      "chosenT": 2,
+      "gaps": [
+        {
+          "foot": 4,
+          "height": 2,
+          "t": 2,
+          "rLow": "1",
+          "rHigh": "1",
+          "gapMin": "1",
+          "gapMax": "1",
+          "gapMinExact": "1/1",
+          "gapMaxExact": "1/1",
+          "passes": true
+        },
+        {
+          "foot": 5,
+          "height": 1,
+          "t": 2,
+          "rLow": "1",
+          "rHigh": "1",
+          "gapMin": "2",
+          "gapMax": "2",
+          "gapMinExact": "2/1",
+          "gapMaxExact": "2/1",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "receiverFile": "data/gauge-intake/separate-receiver.csv",
+      "missingFootStations": [],
+      "parsedRails": [
+        {
+          "station": 4,
+          "low": "0",
+          "high": "0"
+        },
+        {
+          "station": 5,
+          "low": "2",
+          "high": "2"
+        }
+      ],
+      "status": "conflict",
+      "statusZh": "两脚各自可装但无同一块垫·冲突",
+      "guaranteedT": [],
+      "possibleT": [],
+      "chosenT": null,
+      "gaps": []
+    },
+    {
+      "receiverFile": "data/gauge-intake/spanning-receiver.csv",
+      "missingFootStations": [],
+      "parsedRails": [
+        {
+          "station": 4,
+          "low": "9/10",
+          "high": "11/10"
+        },
+        {
+          "station": 5,
+          "low": "9/10",
+          "high": "11/10"
+        }
+      ],
+      "status": "install-only-pending",
+      "statusZh": "误差下可装但不足以担保·待补",
+      "guaranteedT": [],
+      "possibleT": [
+        2
+      ],
+      "chosenT": null,
+      "gaps": []
+    },
+    {
+      "receiverFile": "data/gauge-intake/missing-receiver.csv",
+      "missingFootStations": [
+        5
+      ],
+      "parsedRails": [
+        {
+          "station": 4,
+          "low": "1",
+          "high": "1"
+        }
+      ],
+      "status": "missing-foot-pending",
+      "statusZh": "缺脚待补",
+      "guaranteedT": [],
+      "possibleT": [],
+      "chosenT": null,
+      "gaps": []
+    }
+  ],
+  "adopted": {
+    "receiverFile": "data/gauge-intake/common-receiver.csv",
+    "missingFootStations": [],
+    "parsedRails": [
+      {
+        "station": 4,
+        "low": "1",
+        "high": "1"
+      },
+      {
+        "station": 5,
+        "low": "1",
+        "high": "1"
+      }
+    ],
+    "status": "guarantee",
+    "statusZh": "同一块垫可担保两脚",
+    "guaranteedT": [
+      2
+    ],
+    "possibleT": [
+      2
+    ],
+    "chosenT": 2,
+    "gaps": [
+      {
+        "foot": 4,
+        "height": 2,
+        "t": 2,
+        "rLow": "1",
+        "rHigh": "1",
+        "gapMin": "1",
+        "gapMax": "1",
+        "gapMinExact": "1/1",
+        "gapMaxExact": "1/1",
+        "passes": true
+      },
+      {
+        "foot": 5,
+        "height": 1,
+        "t": 2,
+        "rLow": "1",
+        "rHigh": "1",
+        "gapMin": "2",
+        "gapMax": "2",
+        "gapMinExact": "2/1",
+        "gapMaxExact": "2/1",
+        "passes": true
+      }
+    ]
+  }
+}

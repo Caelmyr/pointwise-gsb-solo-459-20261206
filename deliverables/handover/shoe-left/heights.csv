@@ -1,0 +1,9 @@
+order,station,head,height
+1,0,left,1
+2,1,left,5
+3,2,left,5
+4,3,left,5
+5,4,left,3
+6,5,left,1
+7,6,left,0
+8,7,left,3

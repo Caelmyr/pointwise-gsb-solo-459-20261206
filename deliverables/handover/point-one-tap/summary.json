@@ -1,0 +1,36 @@
+{
+  "key": "pointOne",
+  "dir": "point-one-tap",
+  "tip": "point",
+  "mountedValues": [
+    1,
+    5,
+    5,
+    5,
+    2,
+    1,
+    0,
+    3
+  ],
+  "actions": [
+    {
+      "type": "lower",
+      "index": 4
+    }
+  ],
+  "curve": [
+    2
+  ],
+  "readings": [
+    {
+      "number": 1,
+      "index": 4,
+      "height": 2,
+      "contacts": [
+        4
+      ]
+    }
+  ],
+  "tapePngSha256": "05980a5f638d475da238dc94a0010cfa235760c07c25a70cd1c97d1fe2f60632",
+  "tapePngBytes": 81
+}

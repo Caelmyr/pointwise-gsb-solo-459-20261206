@@ -1,0 +1,75 @@
+{
+  "key": "shoeRightHalf",
+  "dir": "shoe-right-half",
+  "tip": "right",
+  "mountedValues": [
+    1,
+    5,
+    5,
+    5,
+    2,
+    1,
+    0,
+    3
+  ],
+  "actions": [
+    {
+      "type": "lower",
+      "index": 0
+    },
+    {
+      "type": "lower",
+      "index": 1
+    },
+    {
+      "type": "lower",
+      "index": 2
+    },
+    {
+      "type": "lower",
+      "index": 3
+    }
+  ],
+  "curve": [
+    3,
+    5,
+    5,
+    5
+  ],
+  "readings": [
+    {
+      "number": 1,
+      "index": 0,
+      "height": 3,
+      "contacts": [
+        1
+      ]
+    },
+    {
+      "number": 2,
+      "index": 1,
+      "height": 5,
+      "contacts": [
+        1
+      ]
+    },
+    {
+      "number": 3,
+      "index": 2,
+      "height": 5,
+      "contacts": [
+        2
+      ]
+    },
+    {
+      "number": 4,
+      "index": 3,
+      "height": 5,
+      "contacts": [
+        3
+      ]
+    }
+  ],
+  "tapePngSha256": "61df539dfb1d5af0181f8274e2fc710ffddc5fcad5bff15f8dc53022c2a20b3c",
+  "tapePngBytes": 91
+}

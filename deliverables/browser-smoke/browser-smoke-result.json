@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "name": "handover ticket auto-loads 180 shapes in real browser",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "original instrument boots (Wide cap, 0 contacts)",
+      "ok": true,
+      "detail": "Wide cap · 0 actual contacts"
+    },
+    {
+      "name": "original Lower performs one real stop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "measurement log gains one row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "handover Right shoe run signs (2,1) in browser",
+      "ok": true,
+      "detail": "证据推导脚位 (4,5) = (2, 1)；加旧单后剩 8 个相容全形（交脚≠八格全明）。"
+    },
+    {
+      "name": "browser pad recompute adopts t=2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "browser-downloaded tape is a real 8x7 PNG",
+      "ok": true,
+      "detail": "151 bytes"
+    },
+    {
+      "name": "browser main height CSV has the real lower row",
+      "ok": true,
+      "detail": "order,station,head,height | 1,0,broad,4"
+    },
+    {
+      "name": "original Download gauge PNG yields an 8x7 PNG",
+      "ok": true,
+      "detail": "122 bytes"
+    },
+    {
+      "name": "Open run replays saved shoe-right record in browser",
+      "ok": true,
+      "detail": "Right shoe · 8 actual contacts"
+    },
+    {
+      "name": "reopened run reports complete",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "allChecksPassed": true
+}

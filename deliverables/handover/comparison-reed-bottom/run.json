@@ -1,0 +1,48 @@
+{
+  "format": "groove-gauge/1",
+  "values": [
+    1,
+    5,
+    5,
+    5,
+    2,
+    1,
+    0,
+    3
+  ],
+  "head": "broad",
+  "actions": [
+    {
+      "type": "lower",
+      "index": 0
+    },
+    {
+      "type": "lower",
+      "index": 1
+    },
+    {
+      "type": "lower",
+      "index": 2
+    },
+    {
+      "type": "lower",
+      "index": 3
+    },
+    {
+      "type": "lower",
+      "index": 4
+    },
+    {
+      "type": "lower",
+      "index": 5
+    },
+    {
+      "type": "lower",
+      "index": 6
+    },
+    {
+      "type": "lower",
+      "index": 7
+    }
+  ]
+}

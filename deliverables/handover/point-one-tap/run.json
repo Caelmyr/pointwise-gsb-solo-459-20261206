@@ -1,0 +1,20 @@
+{
+  "format": "groove-gauge/1",
+  "values": [
+    1,
+    5,
+    5,
+    5,
+    2,
+    1,
+    0,
+    3
+  ],
+  "head": "point",
+  "actions": [
+    {
+      "type": "lower",
+      "index": 4
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "groove-gauge/pad-recheck/1",
+  "receiverFile": "data/gauge-intake/separate-receiver.csv",
+  "receiverLabel": "同总实尺两份 · 其二（r4=0 / r5=2，总尺相同）",
+  "receiverSha256": "dec039a423710fbec14ffa685d03c8636fb858ede53ebc1ca5450f0b5c23db1b",
+  "parsedRails": [
+    {
+      "station": 4,
+      "lowRaw": "0",
+      "highRaw": "0",
+      "low": "0",
+      "high": "0"
+    },
+    {
+      "station": 5,
+      "lowRaw": "2",
+      "highRaw": "2",
+      "low": "2",
+      "high": "2"
+    }
+  ],
+  "missingFootStations": [],
+  "evidence": {
+    "sourceRun": "deliverables/handover/shoe-right/run.json (reopened via session.reopen)",
+    "derivedFeet": {
+      "4": 2,
+      "5": 1
+    },
+    "crossCheckRun": "deliverables/handover/point-two-feet/run.json",
+    "crossCheckFeet": {
+      "4": 2,
+      "5": 1
+    }
+  },
+  "padRule": "gap_foot = t + r_foot - h_foot; guarantee requires 1 <= gap <= 2 for every r in the closed interval; t integer 0..4; endpoints inclusive.",
+  "plan": {
+    "status": "conflict",
+    "statusZh": "两脚各自可装但无同一块垫·冲突",
+    "reason": "Each foot has thicknesses that fit it individually, but the two allowed t sets have no integer in common for one shared pad.",
+    "perFoot": {
+      "4": {
+        "height": 2,
+        "rail": {
+          "low": "0",
+          "high": "0",
+          "lowQ": {
+            "n": 0,
+            "d": 1
+          },
+          "highQ": {
+            "n": 0,
+            "d": 1
+          }
+        },
+        "guaranteeTRaw": {
+          "tMin": 3,
+          "tMax": 4
+        },
+        "guaranteeT": [
+          3,
+          4
+        ],
+        "possibleT": [
+          3,
+          4
+        ]
+      },
+      "5": {
+        "height": 1,
+        "rail": {
+          "low": "2",
+          "high": "2",
+          "lowQ": {
+            "n": 2,
+            "d": 1
+          },
+          "highQ": {
+            "n": 2,
+            "d": 1
+          }
+        },
+        "guaranteeTRaw": {
+          "tMin": 0,
+          "tMax": 1
+        },
+        "guaranteeT": [
+          0,
+          1
+        ],
+        "possibleT": [
+          0,
+          1
+        ]
+      }
+    },
+    "guaranteedT": [],
+    "possibleT": [],
+    "chosenT": null,
+    "gaps": []
+  },
+  "verdictText": "两脚各自可装但无同一块垫·冲突 (conflict)\n  foot 4: h=2, r∈[0,0], guarantee t∈{3,4}, possible t∈{3,4}\n  foot 5: h=1, r∈[2,2], guarantee t∈{0,1}, possible t∈{0,1}\n  shared guaranteed t ∈ {∅}; shared possible t ∈ {∅}"
+}

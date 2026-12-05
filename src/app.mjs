@@ -3,6 +3,7 @@ import {finished,mount,press} from './carriage.mjs';
 import {download,journal,photo,tape} from './exchange.mjs';
 import {reopen,seal,storage} from './session.mjs';
 import {plot,viewRows} from './panel.mjs';
+import {initHandover} from './handover-ui.mjs';
 
 const byId=name=>document.getElementById(name);
 const status=byId('status');
@@ -96,3 +97,4 @@ for(const [button,verbose] of [['height-log',false],['contact-log',true]]){
   byId(button).addEventListener('click',()=>download(`groove-gauge-${verbose?'contacts':'heights'}.csv`,new Blob([journal(state,verbose)],{type:'text/csv'})));
 }
 setStock();render();
+initHandover();

@@ -1,0 +1,98 @@
+{
+  "schema": "groove-gauge/pad-recheck/1",
+  "receiverFile": "data/gauge-intake/spanning-receiver.csv",
+  "receiverLabel": "跨界一份（r∈[9/10,11/10] 跨过整数 1）",
+  "receiverSha256": "72930404656ee0376cb03bb504d7a74eceafb27731aedf3fc35e340f0db9c680",
+  "parsedRails": [
+    {
+      "station": 4,
+      "lowRaw": "9/10",
+      "highRaw": "11/10",
+      "low": "9/10",
+      "high": "11/10"
+    },
+    {
+      "station": 5,
+      "lowRaw": "9/10",
+      "highRaw": "11/10",
+      "low": "9/10",
+      "high": "11/10"
+    }
+  ],
+  "missingFootStations": [],
+  "evidence": {
+    "sourceRun": "deliverables/handover/shoe-right/run.json (reopened via session.reopen)",
+    "derivedFeet": {
+      "4": 2,
+      "5": 1
+    },
+    "crossCheckRun": "deliverables/handover/point-two-feet/run.json",
+    "crossCheckFeet": {
+      "4": 2,
+      "5": 1
+    }
+  },
+  "padRule": "gap_foot = t + r_foot - h_foot; guarantee requires 1 <= gap <= 2 for every r in the closed interval; t integer 0..4; endpoints inclusive.",
+  "plan": {
+    "status": "install-only-pending",
+    "statusZh": "误差下可装但不足以担保·待补",
+    "reason": "Some thickness is installable for at least one r in the intervals (often the nominal r), but the closed intervals cross a window boundary; an endpoint can push a gap outside 1..2. Re-measure/narrow the independent ruler before adoption.",
+    "perFoot": {
+      "4": {
+        "height": 2,
+        "rail": {
+          "low": "9/10",
+          "high": "11/10",
+          "lowQ": {
+            "n": 9,
+            "d": 10
+          },
+          "highQ": {
+            "n": 11,
+            "d": 10
+          }
+        },
+        "guaranteeTRaw": {
+          "tMin": 3,
+          "tMax": 2
+        },
+        "guaranteeT": [],
+        "possibleT": [
+          2,
+          3
+        ]
+      },
+      "5": {
+        "height": 1,
+        "rail": {
+          "low": "9/10",
+          "high": "11/10",
+          "lowQ": {
+            "n": 9,
+            "d": 10
+          },
+          "highQ": {
+            "n": 11,
+            "d": 10
+          }
+        },
+        "guaranteeTRaw": {
+          "tMin": 2,
+          "tMax": 1
+        },
+        "guaranteeT": [],
+        "possibleT": [
+          1,
+          2
+        ]
+      }
+    },
+    "guaranteedT": [],
+    "possibleT": [
+      2
+    ],
+    "chosenT": null,
+    "gaps": []
+  },
+  "verdictText": "误差下可装但不足以担保·待补 (install-only-pending)\n  foot 4: h=2, r∈[9/10,11/10], guarantee t∈{∅}, possible t∈{2,3}\n  foot 5: h=1, r∈[9/10,11/10], guarantee t∈{∅}, possible t∈{1,2}\n  shared guaranteed t ∈ {∅}; shared possible t ∈ {2}"
+}

@@ -1,0 +1,327 @@
+{
+  "schema": "groove-gauge/deliverables-manifest/1",
+  "root": "deliverables",
+  "fileCount": 64,
+  "files": [
+    {
+      "path": "deliverables/HANDOVER-REPORT.md",
+      "bytes": 11280,
+      "sha256": "5a212da66293b65bd20904d77153b08cd92ba0c7fa30ed82809d7a639c0e80e8"
+    },
+    {
+      "path": "deliverables/browser-smoke/browser-ho-right-tape.png",
+      "bytes": 151,
+      "sha256": "9b38eeb09717d8c2f0555bb30a1c24bb815bb0964b54087ad480a50092a775ee"
+    },
+    {
+      "path": "deliverables/browser-smoke/browser-main-heights.csv",
+      "bytes": 38,
+      "sha256": "87410dbaa5d4ce64c82fd3cff66250cc347acf6069b73d775fba7f82ee6fd460"
+    },
+    {
+      "path": "deliverables/browser-smoke/browser-main-tape.png",
+      "bytes": 122,
+      "sha256": "27ae6706e86823cf0401e7553845515e1fbf195c373f7cde7ca1ce20495095e8"
+    },
+    {
+      "path": "deliverables/browser-smoke/browser-smoke-result.json",
+      "bytes": 1508,
+      "sha256": "af7416a43daba533a80cdba562860c4da740f7691b04a24a315d2916520e2e4e"
+    },
+    {
+      "path": "deliverables/browser-smoke/ho-panel.png",
+      "bytes": 151156,
+      "sha256": "7d6d2d9354ef98bf4707776b42e655afd61a248086ece270614ce2efca7e2526"
+    },
+    {
+      "path": "deliverables/browser-smoke/page-top.png",
+      "bytes": 235435,
+      "sha256": "ac0cb12e3f7682d8a4ad585d418532e6b0093fb4c8cec671e1018bca640b1dde"
+    },
+    {
+      "path": "deliverables/handover/comparison-low-bottom/contacts.csv",
+      "bytes": 155,
+      "sha256": "ae57b4ded32f0e23976292ab1178720d84c2de3f86bd0b7941e91a262c38094c"
+    },
+    {
+      "path": "deliverables/handover/comparison-low-bottom/heights.csv",
+      "bytes": 122,
+      "sha256": "8faa3c59fc08f7cef96cdb2c08d41099a6b1aa9f224cab004a4955b9a3351ea9"
+    },
+    {
+      "path": "deliverables/handover/comparison-low-bottom/run.json",
+      "bytes": 569,
+      "sha256": "11c5f2a3e8f4f60a28be0ead78e5674e9f197fc8be0695fa6da6092154b2337b"
+    },
+    {
+      "path": "deliverables/handover/comparison-low-bottom/summary.json",
+      "bytes": 1666,
+      "sha256": "b0bf7065ba94c280ae821aa443ecd9b27324a67a5aa9f21e92573258b1314437"
+    },
+    {
+      "path": "deliverables/handover/comparison-low-bottom/tape.png",
+      "bytes": 102,
+      "sha256": "f66818a976700e5c55bd0510e19d3bc901e5689b3b433a18f032e2df32f5d8b9"
+    },
+    {
+      "path": "deliverables/handover/comparison-reed-bottom/contacts.csv",
+      "bytes": 155,
+      "sha256": "ae57b4ded32f0e23976292ab1178720d84c2de3f86bd0b7941e91a262c38094c"
+    },
+    {
+      "path": "deliverables/handover/comparison-reed-bottom/heights.csv",
+      "bytes": 122,
+      "sha256": "8faa3c59fc08f7cef96cdb2c08d41099a6b1aa9f224cab004a4955b9a3351ea9"
+    },
+    {
+      "path": "deliverables/handover/comparison-reed-bottom/run.json",
+      "bytes": 569,
+      "sha256": "865bee5f703a3d772f67a607648ac01f7e646603e9c6f1fbb1db4fe449606b33"
+    },
+    {
+      "path": "deliverables/handover/comparison-reed-bottom/summary.json",
+      "bytes": 1668,
+      "sha256": "0f3e4749f8f11654e5281ab65053f712472a3e96637cff881065b94c91f7c85c"
+    },
+    {
+      "path": "deliverables/handover/comparison-reed-bottom/tape.png",
+      "bytes": 102,
+      "sha256": "f66818a976700e5c55bd0510e19d3bc901e5689b3b433a18f032e2df32f5d8b9"
+    },
+    {
+      "path": "deliverables/handover/compatibility.json",
+      "bytes": 23875,
+      "sha256": "59703187decb32a30b40c568d52e02aba3851cfadfbdb5ad771ee1aa89cd2d5c"
+    },
+    {
+      "path": "deliverables/handover/decision.json",
+      "bytes": 3694,
+      "sha256": "83348738356a7e7a46b2215c62667325309d6ba5a123ad0b497b75ee7d1fa1f9"
+    },
+    {
+      "path": "deliverables/handover/evidence.json",
+      "bytes": 37399,
+      "sha256": "804e2339d5a9baa10ee72afebed42a423a67d17e6d012755ab8f72433c0c4154"
+    },
+    {
+      "path": "deliverables/handover/old-ticket.parsed.json",
+      "bytes": 1430,
+      "sha256": "2e0b7bc2f2c75bb44a61d8b7f26772c21dce8f208f89ceb355a4ca773df67ae0"
+    },
+    {
+      "path": "deliverables/handover/plan-guarantee.json",
+      "bytes": 50426,
+      "sha256": "3715162ceca1070385b02405780cd603e9074ada1cdc9c03ea6f940d53b8ad5b"
+    },
+    {
+      "path": "deliverables/handover/point-continue-from-one/contacts.csv",
+      "bytes": 71,
+      "sha256": "5a71d8f72a729226f62317ee123b425c75a52e3677466c35a9739e917764db6e"
+    },
+    {
+      "path": "deliverables/handover/point-continue-from-one/continue-check.json",
+      "bytes": 673,
+      "sha256": "5b07c4487d3d12185007bc9c7a0e5e8187b4c9c70ef11563776088038075c47c"
+    },
+    {
+      "path": "deliverables/handover/point-continue-from-one/heights.csv",
+      "bytes": 50,
+      "sha256": "05240a81e5281577c73e21651d1178774c2f89752f8d45c2fc00d078525776f0"
+    },
+    {
+      "path": "deliverables/handover/point-continue-from-one/run.json",
+      "bytes": 251,
+      "sha256": "41061b01923877e0e8b2d0ba329b970544d48811d48f502f24db562d01aa89c8"
+    },
+    {
+      "path": "deliverables/handover/point-continue-from-one/tape.png",
+      "bytes": 87,
+      "sha256": "af263964e1c17f6091155a3ec737f72b69c90f5b01e54f3d456b566d51d57e0d"
+    },
+    {
+      "path": "deliverables/handover/point-one-tap/contacts.csv",
+      "bytes": 57,
+      "sha256": "808bbeee8b1ec311ccd5f05e70d87d00b5cec5f3b620939758ff07f57b0296c3"
+    },
+    {
+      "path": "deliverables/handover/point-one-tap/heights.csv",
+      "bytes": 38,
+      "sha256": "fced15ce924f41e7fe357e62d600802756f3b31fcb46947c343334a6d39fb092"
+    },
+    {
+      "path": "deliverables/handover/point-one-tap/run.json",
+      "bytes": 198,
+      "sha256": "4484022bef99e88d740f6391426735f9971c9167a12a6faee2b1ac34421f7855"
+    },
+    {
+      "path": "deliverables/handover/point-one-tap/summary.json",
+      "bytes": 481,
+      "sha256": "ecba574a090b54a7316884decbac382854c045ad3401b0369cd19d2d72ce527f"
+    },
+    {
+      "path": "deliverables/handover/point-one-tap/tape.png",
+      "bytes": 81,
+      "sha256": "05980a5f638d475da238dc94a0010cfa235760c07c25a70cd1c97d1fe2f60632"
+    },
+    {
+      "path": "deliverables/handover/point-two-feet/contacts.csv",
+      "bytes": 71,
+      "sha256": "5a71d8f72a729226f62317ee123b425c75a52e3677466c35a9739e917764db6e"
+    },
+    {
+      "path": "deliverables/handover/point-two-feet/heights.csv",
+      "bytes": 50,
+      "sha256": "05240a81e5281577c73e21651d1178774c2f89752f8d45c2fc00d078525776f0"
+    },
+    {
+      "path": "deliverables/handover/point-two-feet/run.json",
+      "bytes": 251,
+      "sha256": "41061b01923877e0e8b2d0ba329b970544d48811d48f502f24db562d01aa89c8"
+    },
+    {
+      "path": "deliverables/handover/point-two-feet/summary.json",
+      "bytes": 649,
+      "sha256": "d1498ad48ede595983822abadd45203f75f55ec87d9edd0cbeb00709764f6fce"
+    },
+    {
+      "path": "deliverables/handover/point-two-feet/tape.png",
+      "bytes": 87,
+      "sha256": "af263964e1c17f6091155a3ec737f72b69c90f5b01e54f3d456b566d51d57e0d"
+    },
+    {
+      "path": "deliverables/handover/same-old-reading-comparison.json",
+      "bytes": 1458,
+      "sha256": "940493dd813e843fcbd2964c6d91e42d9e48351a93c4331022133a04fb8bab37"
+    },
+    {
+      "path": "deliverables/handover/shoe-left/contacts.csv",
+      "bytes": 147,
+      "sha256": "80bf4d61a33617bced49e52f06aa1168ec7447e43a7e38cf5d4a8f10607132dc"
+    },
+    {
+      "path": "deliverables/handover/shoe-left/heights.csv",
+      "bytes": 114,
+      "sha256": "41f6643f7fda584a8d8d076ca49d866aff74d690c821c8587950253ccac8609a"
+    },
+    {
+      "path": "deliverables/handover/shoe-left/run.json",
+      "bytes": 568,
+      "sha256": "223e474967a9a7bd7d64f21b2289babaccb3465ecfb2e1e8af55847f01f6eb6d"
+    },
+    {
+      "path": "deliverables/handover/shoe-left/summary.json",
+      "bytes": 1646,
+      "sha256": "e61d5d0eff0d5c46f387cec428ef7b90fcb4353c3bb47416023bbce23ee12175"
+    },
+    {
+      "path": "deliverables/handover/shoe-left/tape.png",
+      "bytes": 109,
+      "sha256": "c61f6c8e863be1ee45b8250524f39673c7366ca4124f9e852154b977bc030e67"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-continued/contacts.csv",
+      "bytes": 155,
+      "sha256": "9c769f5758053d34efd29b8c5b9721865d20c13e1f35fa7e5846e4af10f7bd96"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-continued/continue-check.json",
+      "bytes": 662,
+      "sha256": "6c930dc7dd79918fdfb55c9b001e8e6b478f97a01a1b1edb578c120586a67a36"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-continued/heights.csv",
+      "bytes": 122,
+      "sha256": "392f0c2203c144007337a158d23b5c4f663a2886d62054ededd59c03e120d898"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-continued/run.json",
+      "bytes": 569,
+      "sha256": "70966740861f1ca05a2654967acfae8c5e7531a5c5aa28c5405f53b715658790"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-continued/tape.png",
+      "bytes": 107,
+      "sha256": "0e7fc5dcd3bdc6c62f9ecef520abf1cf3a8114a71252196b9a4243d1796c619d"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-half/contacts.csv",
+      "bytes": 99,
+      "sha256": "003380e2147d76a0778d2fcf00913613f6c8639ed7d6d5ffd2de504a2c95ca24"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-half/heights.csv",
+      "bytes": 74,
+      "sha256": "caa5928adeecc4fbd76701c1667e38c5183b3aeecd87ae238822f3d1bb4c0b5c"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-half/run.json",
+      "bytes": 357,
+      "sha256": "eeeed7f6a3d720e633958360b667a24377efcbf600fedcc1f33409d3876d8ae3"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-half/summary.json",
+      "bytes": 989,
+      "sha256": "953fcfc79f0fcbdbc933901056819f16280bf4162bce4070111e37ce092d64a5"
+    },
+    {
+      "path": "deliverables/handover/shoe-right-half/tape.png",
+      "bytes": 91,
+      "sha256": "61df539dfb1d5af0181f8274e2fc710ffddc5fcad5bff15f8dc53022c2a20b3c"
+    },
+    {
+      "path": "deliverables/handover/shoe-right/contacts.csv",
+      "bytes": 155,
+      "sha256": "9c769f5758053d34efd29b8c5b9721865d20c13e1f35fa7e5846e4af10f7bd96"
+    },
+    {
+      "path": "deliverables/handover/shoe-right/heights.csv",
+      "bytes": 122,
+      "sha256": "392f0c2203c144007337a158d23b5c4f663a2886d62054ededd59c03e120d898"
+    },
+    {
+      "path": "deliverables/handover/shoe-right/run.json",
+      "bytes": 569,
+      "sha256": "70966740861f1ca05a2654967acfae8c5e7531a5c5aa28c5405f53b715658790"
+    },
+    {
+      "path": "deliverables/handover/shoe-right/summary.json",
+      "bytes": 1649,
+      "sha256": "9317f9a87c527de2a06fb73db9606b7ee50214100c8b76a78b781549444823a9"
+    },
+    {
+      "path": "deliverables/handover/shoe-right/tape.png",
+      "bytes": 107,
+      "sha256": "0e7fc5dcd3bdc6c62f9ecef520abf1cf3a8114a71252196b9a4243d1796c619d"
+    },
+    {
+      "path": "deliverables/pad/adoption.json",
+      "bytes": 3473,
+      "sha256": "86d0c8c3b2ad6b3cb493d1e12d28e0c333945568f9a7ce4fed5f8b4cf40b8fa0"
+    },
+    {
+      "path": "deliverables/pad/recheck-common.json",
+      "bytes": 3055,
+      "sha256": "0bd80da2471ab2c54da0e76345a1c98977ba8dc40b6165c7f52064c9612babe6"
+    },
+    {
+      "path": "deliverables/pad/recheck-missing.json",
+      "bytes": 1954,
+      "sha256": "87b7d6da8150e36ab610bbb6834191fa79e3cf1e619893334e5ec51ee996e613"
+    },
+    {
+      "path": "deliverables/pad/recheck-separate.json",
+      "bytes": 2542,
+      "sha256": "9e4973cf46d372fff400cde35db068bbade4095edcc27399ca9711454d5d1350"
+    },
+    {
+      "path": "deliverables/pad/recheck-spanning.json",
+      "bytes": 2666,
+      "sha256": "a298d51edf902c6e17359cecc9c1f77842f862335f85559e368e8fa64d8b5c08"
+    },
+    {
+      "path": "deliverables/pad/reverify.json",
+      "bytes": 4206,
+      "sha256": "e255e21bb15cac8a5e0103e09c9ff78644b07c8503c0c87071325a784af051cd"
+    }
+  ]
+}

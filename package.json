@@ -1,0 +1,15 @@
+{
+  "name": "groove-gauge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Groove Gauge bench instrument with the original-groove handover work order and shared-pad verification.",
+  "scripts": {
+    "test": "node --test",
+    "test:shipped": "node --test tests/gauge.test.mjs",
+    "handover": "node tools/run-handover.mjs .",
+    "handover:reverify": "node tools/reverify-pad.mjs .",
+    "manifest": "node tools/manifest.mjs .",
+    "serve": "python3 -m http.server 8000"
+  },
+  "engines": {"node": ">=20"}
+}

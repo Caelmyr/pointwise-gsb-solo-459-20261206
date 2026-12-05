@@ -1,0 +1,131 @@
+{
+  "schema": "groove-gauge/pad-recheck/1",
+  "receiverFile": "data/gauge-intake/common-receiver.csv",
+  "receiverLabel": "同总实尺两份 · 其一（双脚 r=1 同尺）",
+  "receiverSha256": "6f301637b9e6e4c0e796f94c8e50d9bf164ffe9555d8c0e7298d24895605933f",
+  "parsedRails": [
+    {
+      "station": 4,
+      "lowRaw": "1",
+      "highRaw": "1",
+      "low": "1",
+      "high": "1"
+    },
+    {
+      "station": 5,
+      "lowRaw": "1",
+      "highRaw": "1",
+      "low": "1",
+      "high": "1"
+    }
+  ],
+  "missingFootStations": [],
+  "evidence": {
+    "sourceRun": "deliverables/handover/shoe-right/run.json (reopened via session.reopen)",
+    "derivedFeet": {
+      "4": 2,
+      "5": 1
+    },
+    "crossCheckRun": "deliverables/handover/point-two-feet/run.json",
+    "crossCheckFeet": {
+      "4": 2,
+      "5": 1
+    }
+  },
+  "padRule": "gap_foot = t + r_foot - h_foot; guarantee requires 1 <= gap <= 2 for every r in the closed interval; t integer 0..4; endpoints inclusive.",
+  "plan": {
+    "status": "guarantee",
+    "statusZh": "同一块垫可担保两脚",
+    "reason": "For every r in both closed ruler intervals and the chosen integer t, both gaps stay within the inclusive 1..2 window.",
+    "perFoot": {
+      "4": {
+        "height": 2,
+        "rail": {
+          "low": "1",
+          "high": "1",
+          "lowQ": {
+            "n": 1,
+            "d": 1
+          },
+          "highQ": {
+            "n": 1,
+            "d": 1
+          }
+        },
+        "guaranteeTRaw": {
+          "tMin": 2,
+          "tMax": 3
+        },
+        "guaranteeT": [
+          2,
+          3
+        ],
+        "possibleT": [
+          2,
+          3
+        ]
+      },
+      "5": {
+        "height": 1,
+        "rail": {
+          "low": "1",
+          "high": "1",
+          "lowQ": {
+            "n": 1,
+            "d": 1
+          },
+          "highQ": {
+            "n": 1,
+            "d": 1
+          }
+        },
+        "guaranteeTRaw": {
+          "tMin": 1,
+          "tMax": 2
+        },
+        "guaranteeT": [
+          1,
+          2
+        ],
+        "possibleT": [
+          1,
+          2
+        ]
+      }
+    },
+    "guaranteedT": [
+      2
+    ],
+    "possibleT": [
+      2
+    ],
+    "chosenT": 2,
+    "gaps": [
+      {
+        "foot": 4,
+        "height": 2,
+        "t": 2,
+        "rLow": "1",
+        "rHigh": "1",
+        "gapMin": "1",
+        "gapMax": "1",
+        "gapMinExact": "1/1",
+        "gapMaxExact": "1/1",
+        "passes": true
+      },
+      {
+        "foot": 5,
+        "height": 1,
+        "t": 2,
+        "rLow": "1",
+        "rHigh": "1",
+        "gapMin": "2",
+        "gapMax": "2",
+        "gapMinExact": "2/1",
+        "gapMaxExact": "2/1",
+        "passes": true
+      }
+    ]
+  },
+  "verdictText": "同一块垫可担保两脚 (guarantee)\n  foot 4: h=2, r∈[1,1], guarantee t∈{2,3}, possible t∈{2,3}\n  foot 5: h=1, r∈[1,1], guarantee t∈{1,2}, possible t∈{1,2}\n  shared guaranteed t ∈ {2}; shared possible t ∈ {2}\n  adopted t=2; gaps: foot4 [1..1] / foot5 [2..2]"
+}

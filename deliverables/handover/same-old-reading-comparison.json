@@ -1,0 +1,66 @@
+{
+  "schema": "groove-gauge/same-old-reading-comparison/1",
+  "oldTicketCurve": [
+    4,
+    5,
+    5,
+    5,
+    4,
+    2,
+    2,
+    3
+  ],
+  "reedBottom": {
+    "label": "Reed notch",
+    "values": [
+      1,
+      5,
+      5,
+      5,
+      2,
+      1,
+      0,
+      3
+    ],
+    "broadCurve": [
+      4,
+      5,
+      5,
+      5,
+      4,
+      2,
+      2,
+      3
+    ],
+    "contactLog": "order,station,head,height,contact_stations\n1,0,broad,4,1\n2,1,broad,5,1\n3,2,broad,5,2\n4,3,broad,5,3\n5,4,broad,4,3\n6,5,broad,2,3\n7,6,broad,2,7\n8,7,broad,3,7",
+    "tapeSha256": "f66818a976700e5c55bd0510e19d3bc901e5689b3b433a18f032e2df32f5d8b9"
+  },
+  "lowBottom": {
+    "label": "Low notch",
+    "values": [
+      0,
+      5,
+      5,
+      5,
+      0,
+      0,
+      0,
+      3
+    ],
+    "broadCurve": [
+      4,
+      5,
+      5,
+      5,
+      4,
+      2,
+      2,
+      3
+    ],
+    "contactLog": "order,station,head,height,contact_stations\n1,0,broad,4,1\n2,1,broad,5,1\n3,2,broad,5,2\n4,3,broad,5,3\n5,4,broad,4,3\n6,5,broad,2,3\n7,6,broad,2,7\n8,7,broad,3,7",
+    "tapeSha256": "f66818a976700e5c55bd0510e19d3bc901e5689b3b433a18f032e2df32f5d8b9"
+  },
+  "identicalHeightCurves": true,
+  "identicalTapeRaster": true,
+  "note": "Both real bench mounts reproduce the old wide-cap readings and the same grey band; their contact tables and true bottoms differ. These teaching contacts are NEW-run proof only and are not evidence about the old shift."
+}

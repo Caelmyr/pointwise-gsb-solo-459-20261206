@@ -1,0 +1,84 @@
+{
+  "schema": "groove-gauge/handover-decision/1",
+  "workOrder": "原槽交接工单 (original-groove handover)",
+  "pendingFeet": [
+    4,
+    5
+  ],
+  "foremanDelivery": {
+    "ticket": "A · 绝不准尖针压痕",
+    "chosenHead": "right",
+    "chosenHeadLabel": "Right shoe",
+    "plan": "Mount one calibrated Right shoe and lower through all eight stations from stop 0.",
+    "executedArtifactDir": "deliverables/handover/shoe-right",
+    "actualCurve": [
+      3,
+      5,
+      5,
+      5,
+      2,
+      1,
+      1,
+      3
+    ],
+    "reason": "Old evidence leaves 12 joint foot pairs. Over every one of the 180 old-compatible shapes, the complete Right-shoe curve yields a unique (h4,h5) pair; on this outgoing piece it verifies h4=2, h5=1 with no sharp stylus contact."
+  },
+  "alternativeTicketB": {
+    "ticket": "B · 最多两次实体读取、局部可落点针",
+    "executed": true,
+    "plan": "Point stylus taps exactly stations 4 and 5 (two physical lowers).",
+    "artifactDir": "deliverables/handover/point-two-feet",
+    "result": "h4=2, h5=1, agrees with the shoe delivery."
+  },
+  "comparisonsRequired": {
+    "twoShoesCompared": {
+      "rightDir": "deliverables/handover/shoe-right",
+      "leftDir": "deliverables/handover/shoe-left",
+      "conclusion": "Right shoe is the guaranteeing direction for feet 4/5 under this old ticket; Left shoe full sweep still leaves five joint pairs on this piece and cannot sign."
+    },
+    "onePointTapTrial": {
+      "artifactDir": "deliverables/handover/point-one-tap",
+      "continuedFromArchive": "deliverables/handover/point-continue-from-one",
+      "conclusion": "One tap at station 4 pins only h4=2; h5 stays in {0,1,2}. A single point lowering is a half order and cannot sign both feet."
+    },
+    "halfShoeContinuation": "deliverables/handover/shoe-right-half + shoe-right-continued (reopen original half record, continue stops 4-7, equals one-shot full run).",
+    "twoBottomSameOldReading": "deliverables/handover/comparison-reed-bottom vs comparison-low-bottom."
+  },
+  "evidenceDerivedFeet": {
+    "4": 2,
+    "5": 1
+  },
+  "mountedPieceForCrossCheck": {
+    "label": "Reed notch",
+    "values": [
+      1,
+      5,
+      5,
+      5,
+      2,
+      1,
+      0,
+      3
+    ],
+    "note": "Mounted same-spec material used to generate the real runs; the signed feet above were derived from logged readings by enumeration, not copied from this profile."
+  },
+  "feetSignedButAllEightKnown": false,
+  "residualAfterChosenEvidence": [
+    "0,5,5,5,2,1,0,3",
+    "0,5,5,5,2,1,1,3",
+    "1,5,5,5,2,1,0,3",
+    "1,5,5,5,2,1,1,3",
+    "2,5,5,5,2,1,0,3",
+    "2,5,5,5,2,1,1,3",
+    "3,5,5,5,2,1,0,3",
+    "3,5,5,5,2,1,1,3"
+  ],
+  "whatCannotBeClaimed": [
+    "The old wide-cap ticket alone cannot name either foot: h4∈{0,1,2,3}, h5∈{0,1,2} and all 12 joint pairs co-occur.",
+    "A complete Left-shoe sweep is the wrong direction here: its short -2 leg rides the forced height-5 shoulder at station 3, so stop 4 reads 3 regardless of h4; five foot pairs remain.",
+    "A half sweep (fewer than six right-shoe lowerings, i.e. stops 0..4 not all read) cannot guarantee both; after stops 0..4 only foot 4 is pinned, and after four lowerings neither foot is newly pinned.",
+    "One point tap signs at most the tapped foot; an unread station may be genuinely missing and a real zero is still proof (point zero records contact station).",
+    "Signing feet 4 and 5 does not establish all eight cells: after old+Right evidence the eight residual shapes differ at stations 0 and 6.",
+    "Plate names, the drawing specimen, teaching contact tables and the same-colour PNG are not extra evidence from the old shift."
+  ]
+}

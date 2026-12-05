@@ -1,0 +1,46 @@
+{
+  "reopenedFrom": "handover/point-one-tap/run.json",
+  "firstTap": {
+    "index": 4,
+    "tip": "point",
+    "height": 2,
+    "contacts": [
+      4
+    ],
+    "supported": [
+      {
+        "source": 4,
+        "offset": 0,
+        "material": 2,
+        "drop": 0,
+        "elevation": 2
+      }
+    ],
+    "number": 1
+  },
+  "addedTap": {
+    "type": "lower",
+    "index": 5
+  },
+  "continuedReadings": [
+    {
+      "index": 4,
+      "height": 2
+    },
+    {
+      "index": 5,
+      "height": 1
+    }
+  ],
+  "directTwoTapReadings": [
+    {
+      "index": 4,
+      "height": 2
+    },
+    {
+      "index": 5,
+      "height": 1
+    }
+  ],
+  "matchesDirectTwoTap": true
+}

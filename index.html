@@ -33,6 +33,38 @@
     </div>
   </div>
   <section class="panel log" aria-labelledby="log-heading"><header class="inside"><div><h2 id="log-heading">Measurement log</h2><p>Every line follows an actual lowering of the head.</p></div></header><div class="table"><table><thead><tr><th>Order</th><th>Station</th><th>Head</th><th>Height</th><th>Contact stations</th></tr></thead><tbody id="measurements"></tbody></table><p id="empty" class="message">No contact has been measured.</p></div></section>
+  <section class="panel ho" id="ho-panel" aria-labelledby="ho-heading"><header class="inside"><div><h2 id="ho-heading">原槽交接工单 · Original groove handover</h2><p id="ho-sub">Old wide-cap ticket → compatible true shapes → new field evidence → shared pad. Foot verdicts are recomputed from logged readings, never from a pre-filled sign-off.</p></div></header>
+    <div class="ho-grid">
+      <div class="ho-block">
+        <h3>1 · 旧班证据与相容真形</h3>
+        <div class="ho-actions"><button id="ho-load-bundled" type="button">Load bundled intake CSV</button><button id="ho-load-file" type="button">Load old-heights.csv…</button><input id="ho-ticket-file" type="file" accept=".csv,text/csv" hidden></div>
+        <p id="ho-ticket-state" class="readback">No old ticket loaded yet.</p>
+        <pre id="ho-analysis" class="ho-report" aria-live="polite">Load data/gauge-intake/old-heights.csv to enumerate every compatible 8-cell shape and the joint foot 4/5 possibilities.</pre>
+      </div>
+      <div class="ho-block">
+        <h3>2 · 新现场证（同一出站件）</h3>
+        <label for="ho-profile">Mounted same-spec profile h0–h7 (drives the real runs; verdicts come from readings)</label>
+        <input id="ho-profile" type="text" value="1, 5, 5, 5, 2, 1, 0, 3" maxlength="38" autocomplete="off" spellcheck="false">
+        <div class="ho-buttons">
+          <button id="ho-run-right" class="primary" type="button">Right shoe · full 8 stops (no needle)</button>
+          <button id="ho-run-left" type="button">Left shoe · full 8 stops (comparison)</button>
+          <button id="ho-run-point2" type="button">Point stylus · taps stations 4 &amp; 5 (≤2 reads)</button>
+          <button id="ho-run-point1" type="button">Point stylus · one tap at station 4 (half order)</button>
+        </div>
+        <label for="ho-evidence">Evidence source for the pad check</label>
+        <select id="ho-evidence"><option value="">Run a plan first…</option></select>
+        <div id="ho-runs" class="ho-runs"></div>
+      </div>
+      <div class="ho-block">
+        <h3>3 · 共用垫 t∈0..4 与独立原尺 r</h3>
+        <label for="ho-rail">Receiver ruler (own original scale)</label>
+        <select id="ho-rail"><option value="common-receiver.csv">common-receiver (r4=r5=1)</option><option value="separate-receiver.csv">separate-receiver (r4=0, r5=2)</option><option value="spanning-receiver.csv">spanning-receiver (r∈[9/10,11/10])</option><option value="missing-receiver.csv">missing-receiver (station 4 only)</option></select>
+        <div class="ho-actions"><button id="ho-load-rail-file" type="button">Load receiver CSV…</button><input id="ho-rail-file" type="file" accept=".csv,text/csv" hidden><button id="ho-pad" class="primary" type="button">Recompute pad verdict</button><button id="ho-save-adoption" type="button">Save adoption JSON</button></div>
+        <pre id="ho-pad-result" class="ho-report">Choose an evidence run and a receiver ruler, then recompute the shared-pad guarantee.</pre>
+      </div>
+    </div>
+    <p id="ho-status" class="ho-status" role="status"></p>
+  </section>
   <p id="status" role="status"></p>
 </main>
 </body></html>

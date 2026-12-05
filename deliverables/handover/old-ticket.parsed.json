@@ -1,0 +1,105 @@
+{
+  "schema": "groove-gauge/old-ticket/1",
+  "source": "data/gauge-intake/old-heights.csv",
+  "head": "broad",
+  "headGeometry": [
+    [
+      -2,
+      -3
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      2,
+      -3
+    ]
+  ],
+  "readings": [
+    {
+      "order": 1,
+      "station": 0,
+      "head": "broad",
+      "height": 4
+    },
+    {
+      "order": 2,
+      "station": 1,
+      "head": "broad",
+      "height": 5
+    },
+    {
+      "order": 3,
+      "station": 2,
+      "head": "broad",
+      "height": 5
+    },
+    {
+      "order": 4,
+      "station": 3,
+      "head": "broad",
+      "height": 5
+    },
+    {
+      "order": 5,
+      "station": 4,
+      "head": "broad",
+      "height": 4
+    },
+    {
+      "order": 6,
+      "station": 5,
+      "head": "broad",
+      "height": 2
+    },
+    {
+      "order": 7,
+      "station": 6,
+      "head": "broad",
+      "height": 2
+    },
+    {
+      "order": 8,
+      "station": 7,
+      "head": "broad",
+      "height": 3
+    }
+  ],
+  "curve": [
+    4,
+    5,
+    5,
+    5,
+    4,
+    2,
+    2,
+    3
+  ],
+  "missingStations": [],
+  "png": {
+    "path": "data/gauge-intake/old-gauge.png",
+    "sha256": "f9874ee2a6e0a041fbaf2baa1e6b44dea8ad89eefbf8b8b689acc4aca29e4966",
+    "bytes": 142,
+    "pixels": "8x7"
+  },
+  "pngCurve": [
+    4,
+    5,
+    5,
+    5,
+    4,
+    2,
+    2,
+    3
+  ],
+  "pngMatchesCsv": true
+}

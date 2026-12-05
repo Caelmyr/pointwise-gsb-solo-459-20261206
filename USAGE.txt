@@ -9,3 +9,12 @@ A calibration pair is horizontal station offset and added vertical height relati
 Saving a run records the specimen, mounted head and actual lowering strokes. Opening a run replays that record. Local storage also preserves the current run.
 
 The incoming old-height ticket and its PNG in data/gauge-intake contain readings from a wide cap and no contact identities. The neighboring receiver CSVs are separate closed rail-height readings. An absent station row gives no support at that foot.
+
+ORIGINAL GROOVE HANDOVER WORK ORDER
+The "原槽交接工单" panel (src/handover-ui.mjs + src/handover.mjs) turns the old wide-cap ticket into an evidence chain for pending feet 4 and 5. It enumerates every 8-cell integer shape (0..6) compatible with the calibrated broad geometry and only in-bounds source addresses, keeps the possible h4/h5 values and every co-occurring joint pair, then filters that set by runs made with the Right/Left soft shoes or point taps. The pad block applies the inclusive rule gap = t + r - h with integer t in 0..4 against each receiver's exact rational [rail_low, rail_high] interval and classifies the result as guarantee / install-only-pending / conflict / missing-foot-pending. The panel uses the same mount, lowering, seal/reopen, CSV and PNG paths as the main instrument; foot verdicts are always recomputed from logged readings.
+
+The saved evidence package lives in deliverables/: HANDOVER-REPORT.md (Chinese work-order report), handover/ (compatibility ledger, decision, two-bottom comparison, shoe/point runs with run.json, CSV and tape PNG, reopen continuations), and pad/ (adoption.json for t=2 on common-receiver, four receiver rechecks, reverify.json). Regenerate with:
+  node tools/run-handover.mjs /workspace
+  node tools/reverify-pad.mjs /workspace
+  node tools/manifest.mjs /workspace
+Tests: node --test (discovers tests/gauge, handover, handover-ui, app-boot and deliverables suites; 64 tests). A real Chromium smoke of the page is tools/browser-smoke.py (serve on port 8124 first; Playwright is under /opt/pointwise-env/site-packages with the bundled chrome-headless-shell).
