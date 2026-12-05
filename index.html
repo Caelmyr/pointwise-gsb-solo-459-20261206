@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A bench instrument for tracing different probe shapes across a grooved specimen.">
+<title>Groove Gauge</title><link rel="stylesheet" href="style.css"><script type="module" src="src/app.mjs"></script>
+</head>
+<body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"></span>Groove Gauge</div><div class="links"><button id="open" type="button">Open run</button><button id="save" type="button">Save run</button><input id="file" type="file" accept="application/json,.json" hidden></div></header>
+<main>
+  <section class="intro"><h1>Groove Gauge</h1><p>Trace a notch with different calibrated tips. The gauge can ride on a nearby shoulder while the groove underneath stays hidden.</p></section>
+  <div class="work">
+    <section class="panel tracing" aria-labelledby="scope-heading">
+      <header class="inside"><div><h2 id="scope-heading">Contact profile</h2><p id="summary"></p></div><label class="check"><input id="show-stock" type="checkbox" checked> Show specimen</label></header>
+      <canvas id="scope" width="675" height="350" role="img" aria-label="Cross-section of the specimen with measured probe heights"></canvas>
+      <div class="legend"><span><i class="material"></i> Specimen</span><span><i class="measured"></i> Measured height</span><span><i class="support"></i> Contact station</span></div>
+      <div class="downloads"><button id="image" type="button">Download gauge PNG</button><button id="height-log" type="button">Download height CSV</button><button id="contact-log" type="button">Download contact CSV</button></div>
+    </section>
+    <div class="right">
+      <section class="panel" aria-labelledby="drive-heading"><header class="inside"><div><h2 id="drive-heading">Carriage</h2><p id="motion"></p></div></header>
+        <div class="controls">
+          <div id="point-settings" hidden><label for="position">Point station</label><select id="position"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></div>
+          <button id="lower" class="primary" type="button">Lower at next stop</button>
+          <label for="inspect">Inspect logged contact</label><select id="inspect"><option value="">Latest contact</option></select><p id="check" class="readback"></p>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="mount-heading"><header class="inside"><div><h2 id="mount-heading">Mount a run</h2><p>A new mounting starts a fresh measurement log.</p></div></header><form id="mount" class="controls">
+        <label for="preset">Stock preset</label><select id="preset"><option value="reed">Reed notch</option><option value="low">Low notch</option><option value="tied">Twin contact</option><option value="custom">Custom profile</option></select>
+        <label for="profile">Heights at stations 0–7</label><input id="profile" type="text" required maxlength="38" autocomplete="off" spellcheck="false">
+        <label for="head">Calibrated head</label><select id="head"><option value="broad">Wide cap</option><option value="left">Left shoe</option><option value="right">Right shoe</option><option value="point">Point stylus</option></select>
+        <p id="head-info" class="readback"></p><button id="new-run" type="submit">Mount specimen and head</button>
+      </form></section>
+    </div>
+  </div>
+  <section class="panel log" aria-labelledby="log-heading"><header class="inside"><div><h2 id="log-heading">Measurement log</h2><p>Every line follows an actual lowering of the head.</p></div></header><div class="table"><table><thead><tr><th>Order</th><th>Station</th><th>Head</th><th>Height</th><th>Contact stations</th></tr></thead><tbody id="measurements"></tbody></table><p id="empty" class="message">No contact has been measured.</p></div></section>
+  <p id="status" role="status"></p>
+</main>
+</body></html>

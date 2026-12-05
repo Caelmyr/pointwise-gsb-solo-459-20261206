@@ -1,0 +1,11 @@
+GROOVE GAUGE
+
+Run `python3 -m http.server 8000` in the repository, then open http://127.0.0.1:8000. All instruments run locally. Run `node --test tests/gauge.test.mjs` for the shipped module tests.
+
+Mount one eight-position specimen and a calibrated head. The cap and the two shoes take eight ordered readings. The point stylus can lower at any station. A measurement is made only by lowering the head. Show specimen toggles the explanatory cross-section and the contact labels. It has no effect on the measurement log or downloads.
+
+A calibration pair is horizontal station offset and added vertical height relative to the middle of the head. Measurement at a station uses the highest sum of material height and the matching offset correction. Only positions physically within 0 to 7 are eligible. The teaching stock heights are integers from 0 to 6. A probe height can come from a different station, or from several at once. Height CSV excludes actual contact identities. Contact CSV includes them, for known-specimen teaching work. The 8×7 native PNG marks measured height in dark teal and the filled column below in pale teal. A real measured zero has a dark mark at the bottom. A missing column has no marks.
+
+Saving a run records the specimen, mounted head and actual lowering strokes. Opening a run replays that record. Local storage also preserves the current run.
+
+The incoming old-height ticket and its PNG in data/gauge-intake contain readings from a wide cap and no contact identities. The neighboring receiver CSVs are separate closed rail-height readings. An absent station row gives no support at that foot.
